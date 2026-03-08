@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"my-mcp-server-ac110e9a": {
+			"url": "https://mcp.tavily.com/mcp/?tavilyApiKey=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",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
